@@ -7,9 +7,7 @@
   const SYMBOL = { EUR: "€", INR: "₹", USD: "$", TND: "TND " };
   const FEE_EUR = 1.99;
   const SHIP_INR_PER_KG = 1500; // our estimate
-  const COUNTRY = { IN: "India", TN: "Tunisia", PK: "Pakistan", BD: "Bangladesh", NP: "Nepal", LK: "Sri Lanka", TR: "Turkey", EG: "Egypt",
-    MA: "Morocco", NG: "Nigeria", CN: "China", VN: "Vietnam", US: "United States", GB: "United Kingdom",
-    DE: "Germany", AT: "Austria", FR: "France", NL: "Netherlands", BE: "Belgium", IT: "Italy", ES: "Spain" };
+  const COUNTRY = { IN: "India", AF: "Afghanistan", AL: "Albania", DZ: "Algeria", AR: "Argentina", AM: "Armenia", AU: "Australia", AZ: "Azerbaijan", BD: "Bangladesh", BA: "Bosnia and Herzegovina", BR: "Brazil", CM: "Cameroon", CA: "Canada", CL: "Chile", CN: "China", CO: "Colombia", EG: "Egypt", ET: "Ethiopia", GE: "Georgia", GH: "Ghana", ID: "Indonesia", IR: "Iran", IQ: "Iraq", IL: "Israel", JP: "Japan", JO: "Jordan", KZ: "Kazakhstan", KE: "Kenya", XK: "Kosovo", LB: "Lebanon", MY: "Malaysia", MX: "Mexico", MD: "Moldova", MA: "Morocco", NP: "Nepal", NZ: "New Zealand", NG: "Nigeria", MK: "North Macedonia", NO: "Norway", PK: "Pakistan", PE: "Peru", PH: "Philippines", SA: "Saudi Arabia", RS: "Serbia", SG: "Singapore", ZA: "South Africa", KR: "South Korea", LK: "Sri Lanka", CH: "Switzerland", SY: "Syria", TH: "Thailand", TN: "Tunisia", TR: "Turkey", UA: "Ukraine", AE: "United Arab Emirates", GB: "United Kingdom", US: "United States", VN: "Vietnam", DE: "Germany", AT: "Austria", BE: "Belgium", BG: "Bulgaria", HR: "Croatia", CY: "Cyprus", CZ: "Czech Republic", DK: "Denmark", EE: "Estonia", FI: "Finland", FR: "France", GR: "Greece", HU: "Hungary", IE: "Ireland", IT: "Italy", LV: "Latvia", LT: "Lithuania", LU: "Luxembourg", MT: "Malta", NL: "Netherlands", PL: "Poland", PT: "Portugal", RO: "Romania", SK: "Slovakia", SI: "Slovenia", ES: "Spain", SE: "Sweden" };
   const EXTRA_NOTES = {
     LIVEANIMAL: "Live animals cannot be sent by post.",
     ANIMALPROD: "Animal products (hair, bones, skins and similar) may need veterinary papers.",
@@ -129,7 +127,7 @@
   function routeMsg() {
     const f = $("from").value, t = $("to").value, msgs = [];
     if (f !== "IN") msgs.push("Typical values in this demo are Indian prices.");
-    if (t !== "DE") msgs.push("Fees and tax shown are Germany's – other countries work the same way.");
+    if (t !== "DE") msgs.push("EU countries share the same customs rules. Fees and VAT shown are Germany's.");
     $("routeMsg").textContent = msgs.join(" ");
   }
   ["from", "to"].forEach((id) => $(id).addEventListener("change", () => { routeMsg(); readStep1(); }));
