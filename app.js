@@ -242,9 +242,36 @@
     if (!on) { $("catlist").classList.add("hidden"); return; }
     const list = COMMON.filter((c) => c.group === b.dataset.g);
     $("catlist").innerHTML = list.map((c) => `<div class="opt" data-id="${c.id}"><span class="dot ${BADGE[c.rule][1]}"></span><span>${esc(c.name)}</span><span class="code">${fmtCode(c.code)}</span></div>`).join("");
+    $("catlist").innerHTML += `<div class="opt other" data-other="1"><span class="plus">+</span><span>Other ${esc(b.dataset.g.toLowerCase())} item – not in the list</span><span class="small muted">type it yourself</span></div>`;
     $("catlist").classList.remove("hidden");
-    $("catlist").querySelectorAll(".opt").forEach((o) => (o.onclick = () => pick(COMMON.find((c) => c.id === o.dataset.id))));
+    $("catlist").querySelectorAll(".opt").forEach((o) => (o.onclick = () => o.dataset.other ? pickOther(b.dataset.g) : pick(COMMON.find((c) => c.id === o.dataset.id))));
   }));
+
+  // "Other" item per category: suggested code, always "please check"
+  const OTHER_CODE = { "Food": "210690", "Spices": "091099", "Sweets & snacks": "170490", "Drinks": "220299", "Clothes": "621149",
+    "Shoes & bags": "640299", "Jewellery & watches": "711719", "Beauty & care": "330499", "Medicine & health": "300490",
+    "Electronics": "854370", "Home & kitchen": "732393", "Books & paper": "490199", "Documents": "490199",
+    "Religious & festival": "830629", "Toys & sports": "950300", "Art & music": "442090", "Baby": "611120", "Tools & other": "820590" };
+  function pickOther(group) {
+    loadOfficial();
+    const code = OTHER_CODE[group] || "210690";
+    const p = { src: "other", label: "", code, price: null, kg: 0.5, rule: "check",
+      note: "Item not in our list. We put a general code for " + group.toLowerCase() + ". Customs may ask for details – describe the item clearly, or search it above to find the exact code.",
+      vat: officialVat(code), group };
+    state.picked = p; state.valTouched = false;
+    $("pSource").textContent = "Other item · " + group;
+    $("pName").textContent = "Other " + group.toLowerCase() + " item";
+    $("pLabel").value = ""; $("pLabel").placeholder = "Write what it is, e.g. " + (group === "Electronics" ? "electric toothbrush" : "homemade chakli");
+    $("pCode").textContent = fmtCode(code);
+    $("pDesc").textContent = "General code for this category" + (DESC[code] ? ": " + DESC[code] : "");
+    $("pBadge").textContent = BADGE.check[0]; $("pBadge").className = "badge mid";
+    $("pNote").textContent = p.note; $("pNote").className = "note";
+    $("qty").value = 1; $("val").value = ""; $("valWarn").className = "warn hidden";
+    $("typWrap").classList.add("hidden");
+    $("picked").classList.remove("hidden");
+    $("picked").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    $("pLabel").focus();
+  }
 
   // ---------- picked item ----------
   function pick(it) {
@@ -262,7 +289,7 @@
     state.picked = p; state.valTouched = false;
     q.value = ""; sugg.classList.add("hidden");
     $("pName").textContent = p.label;
-    $("pLabel").value = p.label;
+    $("pLabel").value = p.label; $("pLabel").placeholder = "";
     $("pCode").textContent = fmtCode(p.code);
     $("pDesc").textContent = p.src === "common" && DESC[p.code] ? "Official meaning: " + DESC[p.code] : p.src === "official" ? "Official code – 6 digits, valid worldwide" : "";
     const [txt, cls] = BADGE[p.rule];
@@ -315,6 +342,7 @@
     if (!checkValue(true)) { $("val").focus(); return; }
     const qty = Math.max(1, Number($("qty").value) || 1);
     const label = $("pLabel").value.trim() || p.label;
+    if (!label) { $("pLabel").focus(); $("valWarn").textContent = "Write what the item is."; $("valWarn").className = "warn"; return; }
     state.basket.push({ label, code: p.code, qty, valueEur: toEur(Number($("val").value) || 0, state.cur), weight: p.kg * qty,
       rule: p.rule, note: p.note, vat: p.vat, src: p.src });
     state.picked = null; $("picked").classList.add("hidden");

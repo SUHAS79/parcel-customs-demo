@@ -6,9 +6,9 @@
   --muted: #7d878c;
   --line: #e2ddd3;
   --line2: #cfc8bb;
-  --teal: #0f5257;
-  --teal2: #0b3d41;
-  --teal-bg: #e3eeec;
+  --teal: #161616;
+  --teal2: #000000;
+  --teal-bg: #efebe4;
   --ok: #2f7a4f;
   --ok-bg: #e5f2e9;
   --mid: #9a5b00;
@@ -85,7 +85,7 @@ legend { font-weight: 600; padding: 0 6px; font-size: 14px; }
 .btn:hover { border-color: var(--ink2); }
 .btn.primary { background: var(--teal); border-color: var(--teal); color: #fff; }
 .btn.primary:hover { background: var(--teal2); }
-.btn.primary:disabled { background: #9fb3b4; border-color: #9fb3b4; cursor: not-allowed; }
+.btn.primary:disabled { background: #b5b1aa; border-color: #b5b1aa; cursor: not-allowed; }
 .btn.ghost { background: transparent; }
 .btn.back { background: transparent; border-color: transparent; color: var(--ink2); padding-left: 4px; }
 .btn.back:hover { color: var(--ink); text-decoration: underline; }
@@ -120,7 +120,7 @@ legend { font-weight: 600; padding: 0 6px; font-size: 14px; }
 .catlist .opt:hover { background: var(--teal-bg); }
 
 /* picked */
-.picked { margin-top: 18px; border: 1px solid var(--teal); border-radius: 8px; padding: 18px 20px; background: #fbfdfc; }
+.picked { margin-top: 18px; border: 1.5px solid var(--ink); border-radius: 8px; padding: 18px 20px; background: #fff; }
 .picked-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
 .picked-head p { margin: 0; }
 .codebox { display: flex; gap: 10px; align-items: baseline; margin: 12px 0; padding: 10px 12px; background: #f6f3ec; border-radius: 6px; }
@@ -163,7 +163,7 @@ legend { font-weight: 600; padding: 0 6px; font-size: 14px; }
 .cost-lines tr.sum td { border-bottom: 0; font-weight: 700; font-size: 15px; padding-top: 10px; }
 .more { margin-top: 14px; }
 .more summary { cursor: pointer; color: var(--teal); font-size: 14px; }
-pre { background: #1c2124; color: #d7e3e0; padding: 14px; border-radius: 8px; overflow: auto; font: 12px/1.5 var(--mono); }
+pre { background: #1c1c1c; color: #e8e4dc; padding: 14px; border-radius: 8px; overflow: auto; font: 12px/1.5 var(--mono); }
 
 /* CN23 paper */
 .paper { padding: 10px; background: repeating-linear-gradient(-45deg, #e9e4da 0 6px, #f1ede5 6px 12px); border-radius: 8px; }
@@ -232,3 +232,6 @@ pre { background: #1c2124; color: #d7e3e0; padding: 14px; border-radius: 8px; ov
   #printArea .cn23 { border: 1.5px solid #000; }
   body { background: #fff; }
 }
+
+.catlist .opt.other { color: var(--ink); font-weight: 600; background: #faf8f4; }
+.catlist .opt.other .plus { font: 600 14px/1 var(--mono); width: 10px; }
