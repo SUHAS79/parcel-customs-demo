@@ -1,0 +1,423 @@
+# name | search words | HS6 | typical price INR per unit | kg per unit | rule | note key | group
+# ---------- Indian food: ready / instant ----------
+Instant noodles, 1 pack|maggi yippee top ramen noodles ramen|190230|15|0.07|ok||Food
+Cup noodles, 1 cup|maggi cup noodles|190230|50|0.07|ok||Food
+Pasta / macaroni, 1 pack|pasta macaroni spaghetti|190219|90|0.5|ok||Food
+Vermicelli (semiya), 1 pack|semiya shavige sevai seviyan vermicelli|190219|50|0.4|ok||Food
+Instant chapati / ready rotis, 1 pack|roti chapati paratha frozen|190590|90|0.4|ok||Food
+Ready paratha (no meat, no paneer), 1 pack|paratha aloo paratha|190590|120|0.4|ok||Food
+Instant upma / poha mix, 1 pack|upma poha mtr mix|210690|80|0.2|ok||Food
+Instant idli / dosa mix, 1 pack|idli dosa rava idli mtr gits batter mix|210690|90|0.5|ok||Food
+Instant gulab jamun mix, 1 pack|gulab jamun mix gits|210690|110|0.2|check|MILKPOWDER|Food
+Ready-to-eat veg curry (e.g. dal makhani), 1 pack|mtr haldiram ready to eat curry rajma chana masala dal|210690|120|0.3|check|VEGLABEL|Food
+Ready-to-eat biryani / pulao (veg), 1 pack|biryani pulao ready to eat|190490|150|0.3|check|VEGLABEL|Food
+Ready-to-eat chicken / mutton curry|chicken curry mutton meat ready|160232|250|0.3|banned|MEAT|Food
+Bisi bele bath mix, 1 pack|bisibelebath mtr|210690|90|0.2|ok||Food
+Puliyogare / tamarind rice mix, 1 pack|puliyogare puliyodarai tamarind rice|210390|80|0.2|ok||Food
+Rasam / sambar paste, 1 jar|rasam sambar paste|210390|90|0.2|ok||Food
+Curry paste / masala paste, 1 jar|curry paste masala paste ginger garlic paste|210390|90|0.3|ok||Food
+Ginger garlic paste, 1 jar|ginger garlic paste|210390|70|0.3|ok||Food
+Papad / appalam, 1 pack|papad papadum appalam happala lijjat|190590|60|0.2|ok||Food
+Fryums / sandige, 1 pack|fryums sandige vadam|190590|60|0.2|ok||Food
+Soup powder, 1 pack|knorr soup|210410|60|0.1|check|VEGLABEL|Food
+Ketchup / sauce, 1 bottle|ketchup tomato sauce kissan maggi sauce|210320|120|0.5|ok||Food
+Soy sauce / chilli sauce, 1 bottle|soy sauce chilli sauce schezwan|210310|100|0.3|ok||Food
+Mayonnaise (with egg), 1 jar|mayonnaise mayo egg|210390|120|0.3|check|EGG|Food
+Jam, 1 jar|jam kissan mixed fruit|200799|150|0.5|ok||Food
+Peanut butter, 1 jar|peanut butter|200811|300|0.5|ok||Food
+Mango pickle, 1 jar|pickle achar uppinakai avakaya mango|200190|150|0.5|ok||Food
+Lemon / lime pickle, 1 jar|pickle achar nimbu lemon lime|200190|150|0.5|ok||Food
+Mixed vegetable pickle, 1 jar|pickle achar mixed|200190|150|0.5|ok||Food
+Gongura pickle, 1 jar|gongura pickle andhra|200190|180|0.5|ok||Food
+Meat / fish / prawn pickle, 1 jar|chicken pickle mutton pickle prawn pickle fish pickle|160290|400|0.5|banned|MEAT|Food
+Chutney powder, 1 pack|chutney pudi gunpowder podi molagapodi|210390|80|0.2|ok||Food
+Coconut chutney (dry), 1 pack|chutney coconut|210390|80|0.2|ok||Food
+# ---------- grains, flour, dal ----------
+Basmati rice, 1 kg|rice chawal akki basmati india gate|100630|150|1|ok||Food
+Sona masoori / normal rice, 1 kg|rice akki sona masoori ponni|100630|70|1|ok||Food
+Brown rice, 1 kg|brown rice|100620|120|1|ok||Food
+Poha (flattened rice), 1 kg|poha avalakki aval chivda flattened rice|190420|80|1|ok||Food
+Puffed rice (murmura), 1 pack|puffed rice murmura mandakki kurmura|190410|40|0.2|ok||Food
+Wheat flour (atta), 1 kg|atta wheat flour aashirvaad godi hittu|110100|60|1|ok||Food
+Maida (white flour), 1 kg|maida white flour all purpose|110100|50|1|ok||Food
+Rava / sooji (semolina), 1 kg|rava sooji semolina bombay rava|110311|60|1|ok||Food
+Besan (gram flour), 1 kg|besan gram flour kadle hittu chickpea flour|110630|100|1|ok||Food
+Ragi flour, 1 kg|ragi finger millet nachni flour|110290|80|1|ok||Food
+Rice flour, 1 kg|rice flour akki hittu|110290|70|1|ok||Food
+Millets (jowar, bajra), 1 kg|millet jowar bajra navane sajje|100829|90|1|ok||Food
+Oats, 1 pack|oats quaker saffola|110412|200|1|ok||Food
+Cornflakes / breakfast cereal, 1 pack|cornflakes kelloggs chocos muesli cereal|190410|200|0.5|ok||Food
+Toor dal, 1 kg|toor dal tur arhar togari bele pigeon pea|071360|160|1|ok||Food
+Moong dal, 1 kg|moong dal hesaru bele green gram|071331|140|1|ok||Food
+Urad dal, 1 kg|urad dal uddina bele black gram|071331|150|1|ok||Food
+Chana dal, 1 kg|chana dal kadle bele bengal gram|071320|100|1|ok||Food
+Masoor dal (red lentils), 1 kg|masoor dal red lentil|071340|110|1|ok||Food
+Rajma (kidney beans), 1 kg|rajma kidney beans|071333|160|1|ok||Food
+Kabuli chana (chickpeas), 1 kg|chana chickpeas chole kabuli|071320|130|1|ok||Food
+Sabudana (sago), 1 kg|sabudana sago javvarisi|190300|100|1|ok||Food
+Sugar, 1 kg|sugar sakkare cheeni|170199|50|1|ok||Food
+Jaggery (gur / bella), 1 kg|jaggery gur bella vellam|170113|80|1|ok||Food
+Salt, 1 kg|salt namak uppu tata salt|250100|25|1|ok||Food
+Black salt (kala namak), 1 pack|black salt kala namak|250100|40|0.2|ok||Food
+Cooking oil (sunflower / groundnut), 1 litre|oil sunflower groundnut fortune cooking oil|151219|180|1|ok||Food
+Coconut oil (cooking), 1 litre|coconut oil parachute|151311|250|1|ok||Food
+Mustard oil, 1 litre|mustard oil sarson|151491|200|1|ok||Food
+Sesame oil (gingelly), 1 litre|sesame oil gingelly til oil|151550|300|1|ok||Food
+Ghee, 1 jar|ghee tuppa nei clarified butter amul nandini|040590|600|1|banned|DAIRY|Food
+Butter|butter amul|040510|60|0.1|banned|DAIRY|Food
+Paneer|paneer cottage cheese|040610|200|0.5|banned|DAIRY|Food
+Cheese|cheese amul slices|040690|200|0.2|banned|DAIRY|Food
+Milk powder|milk powder everyday nestle|040221|400|0.5|banned|DAIRY|Food
+Milk / curd / yogurt|milk curd yogurt dahi mosaru|040120|60|1|banned|DAIRY|Food
+Condensed milk, 1 tin|milkmaid condensed milk|040299|150|0.4|banned|DAIRY|Food
+Eggs|eggs egg motte|040721|8|0.06|banned|EGG|Food
+Meat (any kind)|meat chicken mutton beef pork|020130|500|1|banned|MEAT|Food
+Sausages / salami|sausage salami ham bacon|160100|400|0.5|banned|MEAT|Food
+Dry fish|dry fish dried fish bombil sukhi machli|030559|400|0.5|check|FISH|Food
+Dried prawns / shrimp|dried prawns shrimp|030695|500|0.3|check|FISH|Food
+Tinned tuna / fish|tuna canned fish sardine|160414|200|0.2|check|FISH|Food
+Honey, 1 jar|honey jenu shahad dabur|040900|250|0.5|limit|HONEY|Food
+# ---------- spices ----------
+Turmeric powder, 1 pack|turmeric haldi arishina manjal|091030|60|0.2|ok||Spices
+Chilli powder, 1 pack|chilli powder mirchi lal mirch menasina pudi byadgi|090422|70|0.2|ok||Spices
+Dry red chillies, 1 pack|dry chilli red chilli guntur byadgi|090421|80|0.2|ok||Spices
+Garam masala, 1 pack|garam masala mdh everest|091091|90|0.1|ok||Spices
+Sambar powder, 1 pack|sambar powder sambar masala|091091|70|0.2|ok||Spices
+Rasam powder, 1 pack|rasam powder|091091|70|0.2|ok||Spices
+Biryani masala, 1 pack|biryani masala|091091|70|0.1|ok||Spices
+Chaat masala, 1 pack|chaat masala|091091|60|0.1|ok||Spices
+Pav bhaji / chole masala, 1 pack|pav bhaji masala chole masala kitchen king|091091|70|0.1|ok||Spices
+Cumin seeds (jeera), 1 pack|cumin jeera jeerige|090931|80|0.2|ok||Spices
+Cumin powder, 1 pack|cumin powder jeera powder|090932|80|0.1|ok||Spices
+Coriander powder, 1 pack|coriander powder dhania|090922|60|0.2|ok||Spices
+Coriander seeds, 1 pack|coriander seeds dhania|090921|60|0.2|ok||Spices
+Mustard seeds, 1 pack|mustard seeds rai sasive kadugu|120750|30|0.2|ok||Spices
+Fenugreek seeds (methi), 1 pack|fenugreek methi menthya|091099|40|0.2|ok||Spices
+Kasuri methi (dried leaves), 1 pack|kasuri methi dried fenugreek leaves|091099|50|0.05|ok||Spices
+Fennel seeds (saunf), 1 pack|fennel saunf sompu|090961|60|0.1|ok||Spices
+Ajwain, 1 pack|ajwain carom oma|090961|50|0.1|ok||Spices
+Black pepper, 1 pack|pepper black pepper kali mirch menasu|090411|120|0.1|ok||Spices
+Cardamom (elaichi), 1 pack|cardamom elaichi elakki|090831|300|0.1|ok||Spices
+Cloves, 1 pack|cloves laung lavanga|090710|150|0.1|ok||Spices
+Cinnamon, 1 pack|cinnamon dalchini chakke|090611|80|0.1|ok||Spices
+Bay leaves (dried), 1 pack|bay leaf tej patta|091099|30|0.05|ok||Spices
+Nutmeg / mace, 1 pack|nutmeg jaiphal mace javitri|090811|120|0.05|ok||Spices
+Star anise, 1 pack|star anise chakri phool|090962|80|0.05|ok||Spices
+Saffron (kesar), 1 g|saffron kesar kumkuma kesari|091020|300|0.01|ok||Spices
+Hing (asafoetida), 1 box|hing asafoetida ingu|130190|90|0.05|ok||Spices
+Tamarind, 1 pack|tamarind imli hunase puli|081340|80|0.5|ok||Spices
+Dry ginger powder (saunth), 1 pack|dry ginger saunth shunti|091012|60|0.1|ok||Spices
+Dried curry leaves, 1 pack|curry leaves dried karibevu kadi patta|091099|40|0.05|ok||Spices
+Fresh curry leaves|curry leaves fresh karibevu kadi patta|121190|20|0.05|banned|PLANT|Spices
+Sesame seeds (til), 1 pack|sesame til ellu|120740|50|0.2|ok||Spices
+Poppy seeds (khus khus), 1 pack|poppy seeds khus khus gasagase|120791|200|0.1|check|POPPY|Spices
+Amchur (dry mango powder), 1 pack|amchur dry mango powder|091099|60|0.1|ok||Spices
+# ---------- nuts, dry fruit, fruit/veg ----------
+Cashew nuts, 1 pack|cashew kaju godambi|080132|450|0.5|ok||Food
+Almonds, 1 pack|almond badam|080212|400|0.5|ok||Food
+Pistachios, 1 pack|pista pistachio|080252|500|0.25|ok||Food
+Walnuts, 1 pack|walnut akhrot|080232|400|0.25|ok||Food
+Raisins (kishmish), 1 pack|raisins kishmish ona drakshi|080620|150|0.25|ok||Food
+Dates, 1 pack|dates khajur kharjura|080410|200|0.5|ok||Food
+Dried figs (anjeer), 1 pack|anjeer anjir dried figs|080420|400|0.25|ok||Food
+Peanuts (groundnuts), 1 kg|peanut groundnut kadlekai moongphali|120242|150|1|ok||Food
+Roasted / masala peanuts, 1 pack|masala peanuts roasted groundnut|200811|60|0.2|ok||Food
+Makhana (fox nuts), 1 pack|makhana fox nut lotus seed|200819|250|0.1|ok||Food
+Dry coconut (copra), 1 pc|dry coconut copra kobbari|080111|60|0.3|ok||Food
+Desiccated coconut, 1 pack|desiccated coconut powder|080111|80|0.2|ok||Food
+Fresh coconut|coconut tender coconut fresh|080119|40|1|ok||Food
+Fresh mangoes|mango alphonso badami fresh fruit|080450|100|0.3|banned|PLANT|Food
+Bananas|banana bale hannu|080390|10|0.15|ok||Food
+Other fresh fruit (e.g. guava, chikoo, jackfruit)|fruit guava chikoo jackfruit papaya fresh|081090|80|0.5|banned|PLANT|Food
+Fresh vegetables (e.g. drumstick, okra)|vegetable drumstick bhindi okra brinjal tondli fresh|070999|60|0.5|banned|PLANT|Food
+Fresh green chillies|green chilli hasi menasinakai|070960|20|0.1|banned|PLANT|Food
+Fresh ginger / turmeric root|ginger root fresh turmeric|091011|40|0.2|banned|PLANT|Food
+Dried mango (aam papad), 1 pack|aam papad mango bar dried mango|200799|80|0.2|ok||Food
+Amla candy / murabba, 1 pack|amla candy murabba gooseberry|200899|100|0.25|ok||Food
+Plant seeds for sowing|seeds for planting sowing garden seeds vegetable seeds|120991|50|0.05|banned|SEED|Food
+# ---------- sweets & snacks ----------
+Biscuits, 1 pack|biscuit parle g good day marie bourbon britannia|190531|40|0.2|ok||Sweets & snacks
+Cookies / cream biscuits, 1 pack|cookies cream biscuit oreo hide and seek|190531|60|0.2|ok||Sweets & snacks
+Rusk, 1 pack|rusk toast|190540|60|0.3|ok||Sweets & snacks
+Cake (packaged), 1 pc|cake plum cake|190590|150|0.4|ok||Sweets & snacks
+Namkeen / mixture, 1 pack|namkeen mixture haldiram bhujia sev chivda khara|210690|60|0.2|ok||Sweets & snacks
+Aloo bhujia, 1 pack|aloo bhujia haldiram|200520|60|0.2|ok||Sweets & snacks
+Banana chips, 1 pack|banana chips kerala chips|200899|100|0.25|ok||Sweets & snacks
+Potato chips, 1 pack|lays chips kurkure|200520|20|0.05|ok||Sweets & snacks
+Chakli / murukku, 1 pack|chakli murukku chakkuli|190590|100|0.25|ok||Sweets & snacks
+Nippattu / thattai, 1 pack|nippattu thattai|190590|100|0.25|ok||Sweets & snacks
+Khakhra, 1 pack|khakhra|190590|80|0.2|ok||Sweets & snacks
+Chocolate, 1 bar|chocolate dairy milk cadbury kitkat 5 star|180632|100|0.1|ok||Sweets & snacks
+Chocolate box (gift), 1 box|chocolate box celebrations ferrero gift|180690|400|0.3|ok||Sweets & snacks
+Toffees / candy, 1 pack|toffee candy eclairs pulse mango bite|170490|100|0.3|ok||Sweets & snacks
+Chikki (peanut / til), 1 pack|chikki peanut chikki til chikki|170490|80|0.25|ok||Sweets & snacks
+Indian sweets without milk (e.g. jalebi, soan papdi), 1 box|jalebi soan papdi mysore pak without ghee laddu boondi sweets|170490|250|0.5|check|SWEETCHECK|Sweets & snacks
+Milk sweets (peda, barfi, rasgulla, kaju katli)|peda barfi burfi rasgulla rasmalai kalakand dharwad peda kaju katli milk sweets|040490|300|0.5|banned|DAIRY|Sweets & snacks
+Mysore pak (with ghee), 1 box|mysore pak ghee sweet|040590|350|0.5|banned|DAIRY|Sweets & snacks
+Holige / obbattu, 1 pack|holige obbattu puran poli|190590|200|0.3|ok||Sweets & snacks
+Mouth freshener (mukhwas), 1 pack|mukhwas mouth freshener saunf mix|210690|80|0.1|ok||Sweets & snacks
+Paan masala / supari, 1 pack|paan masala supari areca nut betel nut|080280|60|0.1|check|SUPARI|Sweets & snacks
+Chewing gum, 1 pack|chewing gum|170410|50|0.05|ok||Sweets & snacks
+# ---------- drinks ----------
+Black tea (e.g. Assam, Darjeeling), 1 pack|tea chai chaha assam darjeeling tata taj mahal red label|090230|250|0.5|ok||Drinks
+Green tea, 1 pack|green tea|090210|200|0.1|ok||Drinks
+Masala tea / tea bags, 1 box|tea bags masala chai|090230|150|0.1|ok||Drinks
+Filter coffee powder, 1 pack|coffee filter coffee kaapi coorg chicory|090121|200|0.5|limit|COFFEE|Drinks
+Instant coffee, 1 jar|instant coffee nescafe bru|210111|300|0.2|limit|COFFEE|Drinks
+Coffee beans, 1 pack|coffee beans|090121|400|0.5|limit|COFFEE|Drinks
+Bournvita / Horlicks, 1 jar|bournvita horlicks boost complan malt drink|190190|300|0.5|check|MILKPOWDER|Drinks
+Rooh Afza / sharbat syrup, 1 bottle|rooh afza sharbat syrup squash|210690|150|0.75|ok||Drinks
+Juice (packaged), 1 litre|juice real frooti maaza|200989|100|1|ok||Drinks
+Soft drink, 1 bottle|coca cola pepsi thums up soft drink soda|220210|40|0.6|ok||Drinks
+Whisky / rum / vodka, 1 bottle|whisky whiskey rum vodka gin old monk alcohol liquor spirits|220830|1500|1.2|limit|ALC|Drinks
+Wine, 1 bottle|wine sula red wine|220421|1200|1.2|limit|ALC|Drinks
+Beer, 1 bottle|beer kingfisher|220300|150|0.7|limit|ALC|Drinks
+Feni / local liquor, 1 bottle|feni toddy arrack local liquor|220890|500|1|limit|ALC|Drinks
+# ---------- clothes ----------
+T-shirt (cotton)|tshirt t-shirt tee|610910|400|0.2|ok||Clothes
+Shirt (men, cotton)|shirt formal shirt casual shirt|620520|900|0.3|ok||Clothes
+Kurta (men)|kurta kurti men|620520|800|0.3|ok||Clothes
+Kurti / kurta (women)|kurti kurta women top|620630|700|0.3|ok||Clothes
+Salwar suit / churidar set|salwar kameez churidar suit dress material|620442|1500|0.6|ok||Clothes
+Saree (cotton)|saree sari cotton|621142|1500|0.6|ok||Clothes
+Saree (silk, e.g. Mysore silk)|saree sari silk mysore silk kanjeevaram banarasi|621149|6000|0.7|ok||Clothes
+Lehenga|lehenga ghagra choli|620449|4000|1.5|ok||Clothes
+Dhoti / veshti / lungi|dhoti veshti panche lungi mundu|621132|500|0.4|ok||Clothes
+Sherwani|sherwani wedding|620319|6000|1.5|ok||Clothes
+Jeans|jeans denim|620342|1200|0.6|ok||Clothes
+Trousers / pants|trousers pants chinos|620342|1000|0.5|ok||Clothes
+Shorts|shorts|620342|500|0.25|ok||Clothes
+Track pants / joggers|track pants joggers|610462|600|0.3|ok||Clothes
+Jacket|jacket|620140|2500|0.8|ok||Clothes
+Winter jacket / puffer|winter jacket puffer down jacket|620140|4000|1|ok||Clothes
+Hoodie / sweatshirt|hoodie sweatshirt|611020|1200|0.5|ok||Clothes
+Sweater / cardigan|sweater cardigan woollen|611011|1200|0.5|ok||Clothes
+Thermal wear|thermal inner thermals|610711|600|0.3|ok||Clothes
+Dress (women)|dress frock gown|620444|1500|0.4|ok||Clothes
+Skirt|skirt|620452|700|0.3|ok||Clothes
+Nightwear / pyjamas|nightwear pyjama nighty|610831|600|0.3|ok||Clothes
+Underwear / innerwear, 1 pack|underwear briefs vest bra innerwear|610711|500|0.2|ok||Clothes
+Socks, 1 pack|socks|611595|200|0.1|ok||Clothes
+Shawl / stole / dupatta|shawl stole dupatta scarf pashmina|621420|800|0.2|ok||Clothes
+Pashmina / shahtoosh shawl (check material)|pashmina shahtoosh|621420|5000|0.2|check|CITES|Clothes
+Cap / hat|cap hat|650500|300|0.1|ok||Clothes
+Gloves|gloves|611693|300|0.1|ok||Clothes
+School / office uniform|uniform|620342|800|0.5|ok||Clothes
+Raincoat|raincoat|620140|600|0.4|ok||Clothes
+# ---------- shoes, bags, accessories ----------
+Sports shoes|shoes sneakers sports shoes running shoes nike adidas|640411|3000|0.8|ok||Shoes & bags
+Formal / leather shoes|leather shoes formal shoes|640399|2500|0.9|ok||Shoes & bags
+Sandals / chappals|sandals chappal slippers flip flops|640299|500|0.4|ok||Shoes & bags
+Kolhapuri chappals|kolhapuri chappal|640399|800|0.5|ok||Shoes & bags
+Mojari / jutti|mojari jutti|640399|1000|0.5|ok||Shoes & bags
+Backpack|backpack school bag rucksack|420292|1500|0.7|ok||Shoes & bags
+Handbag (leather)|handbag purse ladies bag leather|420221|2500|0.6|ok||Shoes & bags
+Handbag (fabric)|handbag cloth bag tote|420222|800|0.4|ok||Shoes & bags
+Wallet|wallet purse leather|420231|700|0.1|ok||Shoes & bags
+Belt|belt leather belt|420330|500|0.15|ok||Shoes & bags
+Suitcase / trolley|suitcase trolley luggage|420212|4000|3.5|ok||Shoes & bags
+Sunglasses|sunglasses goggles shades|900410|1000|0.1|ok||Shoes & bags
+Spectacles / glasses frame|spectacles glasses specs frame|900311|1500|0.1|ok||Shoes & bags
+Contact lenses|contact lens|900130|1000|0.05|ok||Shoes & bags
+Umbrella|umbrella|660191|400|0.4|ok||Shoes & bags
+"Branded" copy / replica (fake brand)|replica fake first copy duplicate brand gucci louis vuitton rolex copy|420221|1000|0.5|banned|FAKE|Shoes & bags
+# ---------- jewellery & watches ----------
+Gold jewellery (chain, ring, earrings)|gold jewellery jewelry chain ring earrings bangle necklace mangalsutra|711319|60000|0.02|check|GOLD|Jewellery & watches
+Silver jewellery / anklets|silver jewellery payal anklet silver|711311|3000|0.05|check|GOLD|Jewellery & watches
+Silver items (pooja plate, coins)|silver plate silver coin silver lamp|711411|5000|0.2|check|GOLD|Jewellery & watches
+Gold coin|gold coin|711890|60000|0.01|check|GOLD|Jewellery & watches
+Imitation / fashion jewellery|imitation jewellery artificial fashion jewelry|711719|500|0.1|ok||Jewellery & watches
+Glass / lac bangles, 1 set|bangles glass bangles bale chudi|701890|200|0.2|ok||Jewellery & watches
+Bindi / sindoor, 1 pack|bindi sindoor kumkum|330499|50|0.02|ok||Jewellery & watches
+Wrist watch|watch wristwatch titan fastrack|910212|3000|0.1|ok||Jewellery & watches
+Smart watch / fitness band|smartwatch fitness band noise boat apple watch|851762|3000|0.1|check|BATT|Jewellery & watches
+Hair clips / accessories|hair clip hair band accessories|961511|100|0.05|ok||Jewellery & watches
+# ---------- beauty & personal care ----------
+Shampoo, 1 bottle|shampoo|330510|200|0.4|ok||Beauty & care
+Hair oil (coconut, amla), 1 bottle|hair oil coconut oil parachute amla oil|330590|150|0.3|ok||Beauty & care
+Soap, 1 pack|soap mysore sandal soap bath soap|340111|150|0.4|ok||Beauty & care
+Body lotion / cream|lotion cream moisturiser|330499|250|0.3|ok||Beauty & care
+Face wash|face wash|330499|200|0.15|ok||Beauty & care
+Sunscreen|sunscreen sunblock|330499|300|0.1|ok||Beauty & care
+Toothpaste|toothpaste colgate|330610|100|0.2|ok||Beauty & care
+Toothbrush, 1 pack|toothbrush|960321|80|0.05|ok||Beauty & care
+Deodorant (spray)|deodorant deo spray body spray axe|330720|250|0.2|check|AEROSOL|Beauty & care
+Perfume / attar|perfume attar ittar scent fragrance|330300|1500|0.2|check|PERF|Beauty & care
+Kajal / eyeliner|kajal eyeliner kohl|330420|150|0.02|ok||Beauty & care
+Lipstick|lipstick|330410|400|0.02|ok||Beauty & care
+Make-up kit|makeup kit foundation compact powder|330491|1500|0.3|ok||Beauty & care
+Nail polish|nail polish|330430|150|0.05|check|FLAM|Beauty & care
+Henna / mehndi powder|henna mehndi mehendi|140490|80|0.1|ok||Beauty & care
+Hair dye|hair dye hair colour|330590|200|0.1|ok||Beauty & care
+Razor / shaving kit|razor shaving blades gillette|821210|300|0.1|ok||Beauty & care
+Trimmer / shaver (electric)|trimmer shaver philips beard trimmer|851010|1500|0.3|check|BATT|Beauty & care
+Hair dryer / straightener|hair dryer straightener|851631|1500|0.6|ok||Beauty & care
+Sanitary pads, 1 pack|sanitary pads whisper stayfree|961900|150|0.2|ok||Beauty & care
+Diapers, 1 pack|diapers pampers huggies|961900|600|1|ok||Beauty & care
+Comb / hair brush|comb hair brush|961590|80|0.05|ok||Beauty & care
+# ---------- medicine & health ----------
+Prescription medicine|medicine tablets prescription drugs antibiotic|300490|500|0.1|check|MED|Medicine & health
+Over-the-counter medicine (e.g. paracetamol)|paracetamol dolo crocin painkiller cold medicine|300490|50|0.05|check|MED|Medicine & health
+Ayurvedic medicine|ayurvedic ayurveda chyawanprash triphala himalaya patanjali dabur|300490|300|0.3|check|AYUR|Medicine & health
+Homeopathic medicine|homeopathy homeopathic|300490|200|0.1|check|MED|Medicine & health
+Vitamins / supplements|vitamins supplements multivitamin|210690|600|0.2|check|SUPP|Medicine & health
+Protein powder|protein powder whey|210610|2500|1|check|MILKPOWDER|Medicine & health
+Balm (e.g. Zandu, Amrutanjan, Vicks)|balm vicks zandu amrutanjan tiger balm|300490|60|0.05|ok||Medicine & health
+First aid kit / bandages|first aid bandage band aid|300590|300|0.3|ok||Medicine & health
+Thermometer|thermometer|902519|300|0.05|ok||Medicine & health
+BP monitor / glucometer|bp monitor blood pressure glucometer|901890|2000|0.5|ok||Medicine & health
+Face masks, 1 pack|face mask n95|630790|200|0.1|ok||Medicine & health
+Insulin / injections|insulin injection syringe|300431|1000|0.2|check|MED|Medicine & health
+# ---------- electronics ----------
+Mobile phone|mobile phone smartphone iphone samsung redmi oneplus|851713|20000|0.2|check|BATT|Electronics
+Laptop|laptop notebook macbook dell hp lenovo|847130|60000|2|check|BATT|Electronics
+Tablet / iPad|tablet ipad|847130|25000|0.5|check|BATT|Electronics
+Desktop computer|desktop pc cpu|847150|40000|8|ok||Electronics
+Monitor|monitor screen display|852852|10000|4|ok||Electronics
+Keyboard / mouse|keyboard mouse|847160|800|0.5|ok||Electronics
+Headphones / earphones (wired)|headphones earphones wired|851830|800|0.2|ok||Electronics
+Wireless earbuds|earbuds airpods boat wireless bluetooth earphones|851830|2000|0.1|check|BATT|Electronics
+Bluetooth speaker|speaker bluetooth speaker jbl|851822|2000|0.5|check|BATT|Electronics
+Power bank|power bank|850760|1500|0.3|banned|POWERBANK|Electronics
+Phone charger / cable|charger cable usb adapter|850440|400|0.1|ok||Electronics
+Phone case / cover|phone case cover|392690|300|0.05|ok||Electronics
+Screen protector / tempered glass|tempered glass screen guard|700729|200|0.02|ok||Electronics
+Memory card / pen drive|pen drive usb stick memory card sd card|852351|600|0.02|ok||Electronics
+External hard disk / SSD|hard disk ssd external hdd|847170|5000|0.2|ok||Electronics
+Camera|camera dslr canon nikon sony|852589|40000|1|check|BATT|Electronics
+GoPro / action camera|gopro action camera|852589|25000|0.2|check|BATT|Electronics
+Drone|drone dji|880621|50000|1|check|DRONE|Electronics
+Router / modem|router wifi modem|851762|1500|0.4|ok||Electronics
+Printer|printer|844332|8000|5|ok||Electronics
+Calculator|calculator scientific casio|847010|800|0.2|ok||Electronics
+Batteries (AA, AAA), 1 pack|battery aa aaa cells|850610|100|0.1|check|BATT|Electronics
+Extension board / plug adapter|extension board plug adapter travel adapter|853669|400|0.3|ok||Electronics
+Electric kettle|kettle electric kettle|851671|1000|1|ok||Electronics
+Mixer grinder|mixer grinder mixie preethi|850940|3500|4|ok||Electronics
+Rice cooker|rice cooker|851660|2500|2.5|ok||Electronics
+Induction stove|induction stove cooktop|851660|2500|2.5|ok||Electronics
+Iron (clothes)|iron box press|851640|800|1|ok||Electronics
+Table lamp / LED light|lamp led light bulb|940521|500|0.5|ok||Electronics
+Fairy lights / diya lights|fairy lights serial lights diwali lights|940531|300|0.2|ok||Electronics
+Television|tv television smart tv|852872|25000|8|ok||Electronics
+Gaming console / controller|playstation ps5 xbox controller gaming console|950450|30000|3|ok||Electronics
+Video games (disc)|video game cd dvd game disc|852349|2000|0.1|ok||Electronics
+E-cigarette / vape|vape e cigarette ecig|854340|2000|0.1|check|ECIG|Electronics
+# ---------- home & kitchen ----------
+Steel plates / utensils|steel plates utensils thali glass tumbler bowl|732393|400|0.5|ok||Home & kitchen
+Pressure cooker|pressure cooker prestige hawkins|732393|2000|3|ok||Home & kitchen
+Tawa / kadai / pan|tawa kadai pan wok frying pan dosa tawa|732391|800|1.5|ok||Home & kitchen
+Idli stand / idli cooker|idli stand idli cooker|732393|600|1|ok||Home & kitchen
+Masala box (spice box)|masala dabba spice box|732393|500|0.8|ok||Home & kitchen
+Steel tiffin / lunch box|tiffin lunch box dabba|732393|500|0.5|ok||Home & kitchen
+Water bottle|water bottle milton flask thermos|961700|500|0.4|ok||Home & kitchen
+Coffee filter (South Indian)|coffee filter south indian filter|732393|400|0.4|ok||Home & kitchen
+Brass / copper vessels|brass copper vessel lota|741810|1500|1|ok||Home & kitchen
+Plastic containers|plastic container box tupperware|392410|300|0.4|ok||Home & kitchen
+Kitchen knife|kitchen knife|821192|300|0.2|ok||Home & kitchen
+Chopping board / rolling pin (wood)|rolling pin belan chopping board chakla|441990|300|0.6|ok||Home & kitchen
+Crockery / ceramic cups|crockery cups mugs ceramic|691200|600|1|ok||Home & kitchen
+Glass items (glasses, bowls)|glass glasses bowl|701349|500|1|ok||Home & kitchen
+Bedsheet|bedsheet bed sheet|630231|800|0.8|ok||Home & kitchen
+Blanket / quilt|blanket quilt razai|630140|1500|1.5|ok||Home & kitchen
+Pillow|pillow|940490|500|0.8|ok||Home & kitchen
+Towel|towel|630260|300|0.4|ok||Home & kitchen
+Curtains|curtain|630391|800|1|ok||Home & kitchen
+Carpet / rug / dhurrie|carpet rug dhurrie mat|570500|2000|2|ok||Home & kitchen
+Yoga mat|yoga mat|401699|600|1|ok||Home & kitchen
+Doormat|door mat|570500|200|0.5|ok||Home & kitchen
+Cushion covers|cushion cover|630492|300|0.2|ok||Home & kitchen
+Wall clock|wall clock clock|910521|800|0.6|ok||Home & kitchen
+Photo frame|photo frame|441490|300|0.4|ok||Home & kitchen
+Mosquito repellent / coil|mosquito coil good knight all out repellent|380891|100|0.2|check|CHEM|Home & kitchen
+Detergent / cleaning products|detergent surf excel cleaning liquid|340250|200|1|ok||Home & kitchen
+Lighter / matches|lighter matchbox matches|961310|20|0.05|banned|FLAMBAN|Home & kitchen
+# ---------- books & stationery ----------
+Books|book books novel textbook|490199|400|0.5|ok||Books & paper
+Notebooks|notebook classmate|482020|100|0.3|ok||Books & paper
+Diary / planner|diary planner|482010|300|0.4|ok||Books & paper
+Pens / pencils, 1 set|pens pencils stationery|960810|100|0.1|ok||Books & paper
+Colour pencils / crayons|colour pencils crayons sketch pens|960990|200|0.2|ok||Books & paper
+Calendar|calendar|491000|150|0.3|ok||Books & paper
+Greeting cards|greeting card card|490900|100|0.05|ok||Books & paper
+Photos / printed photos|photos photographs prints|491199|100|0.1|ok||Books & paper
+Magazines / newspapers|magazine newspaper comics|490290|100|0.2|ok||Books & paper
+Maps / posters|map poster|490590|200|0.2|ok||Books & paper
+# ---------- documents ----------
+Documents (certificates, letters)|documents certificates marksheet degree letter papers|490199|0|0.2|ok|DOCS|Documents
+Passport / ID (original)|passport id card aadhaar original|491199|0|0.1|check|ID|Documents
+# ---------- religious & festival ----------
+Agarbatti / incense sticks, 1 box|agarbatti incense sticks cycle|330741|80|0.1|ok||Religious & festival
+Dhoop / sambrani|dhoop sambrani|330749|80|0.1|ok||Religious & festival
+Camphor (kapoor)|camphor kapoor karpura|290621|50|0.05|check|FLAM|Religious & festival
+Brass diya / oil lamp|diya lamp deepa brass lamp kuthuvilakku|741810|500|0.5|ok||Religious & festival
+Clay diyas, 1 set|clay diya mud lamp|691390|100|0.3|ok||Religious & festival
+God idol / statue (brass)|idol statue ganesha murti brass idol|830629|1500|1|ok||Religious & festival
+God idol (clay / marble)|ganesh idol clay marble murti|691390|800|1|ok||Religious & festival
+Pooja items set (kumkum, haldi, thread)|pooja items puja samagri kumkum thread|330499|200|0.3|ok||Religious & festival
+Rudraksha / mala|rudraksha mala japa beads|060490|300|0.05|check|PLANT|Religious & festival
+Rakhi|rakhi rakshabandhan|630790|100|0.02|ok||Religious & festival
+Rangoli colours|rangoli colours|321290|100|0.3|ok||Religious & festival
+Holi colours (gulal)|holi colours gulal|321290|100|0.3|ok||Religious & festival
+Fireworks / crackers|crackers fireworks patakhe diwali crackers|360410|500|0.5|banned|FIRE|Religious & festival
+Wedding cards / invitations|wedding card invitation|490900|50|0.05|ok||Religious & festival
+Holy water / Gangajal|gangajal holy water|220190|50|0.5|ok||Religious & festival
+Prasad (dry, no milk)|prasad prasadam laddu tirupati laddu|170490|100|0.2|check|SWEETCHECK|Religious & festival
+# ---------- toys, games, sports ----------
+Toys (soft toys, dolls)|toys soft toy teddy doll|950300|500|0.3|ok||Toys & sports
+Board games (ludo, chess, carrom coins)|board game ludo chess snakes ladders|950490|400|0.5|ok||Toys & sports
+Playing cards|playing cards|950440|100|0.1|ok||Toys & sports
+Carrom board|carrom board|950490|2000|6|ok||Toys & sports
+LEGO / building blocks|lego blocks|950300|2000|0.5|ok||Toys & sports
+Remote-control car / toy with battery|rc car remote control toy|950300|1500|0.5|check|BATT|Toys & sports
+Toy gun|toy gun water gun|950300|300|0.3|check|TOYGUN|Toys & sports
+Cricket bat|cricket bat kashmir willow english willow|950699|2500|1.2|ok||Toys & sports
+Cricket ball|cricket ball leather ball tennis ball|950669|300|0.2|ok||Toys & sports
+Cricket kit (pads, gloves, helmet)|cricket pads gloves helmet kit|950699|4000|4|ok||Toys & sports
+Football|football soccer ball|950662|800|0.5|ok||Toys & sports
+Badminton racket / shuttles|badminton racket shuttle cock yonex|950659|1500|0.3|ok||Toys & sports
+Tennis racket|tennis racket|950651|3000|0.3|ok||Toys & sports
+Table tennis bat / balls|table tennis tt bat ping pong|950640|800|0.2|ok||Toys & sports
+Gym equipment (dumbbells)|dumbbells weights gym|950691|1500|5|ok||Toys & sports
+Sports jersey|jersey sports jersey team jersey|611030|800|0.2|ok||Toys & sports
+Bicycle|bicycle cycle|871200|8000|14|ok||Toys & sports
+Skates / skateboard|skates skateboard|950670|2000|2|ok||Toys & sports
+Kite / manja|kite patang manja|950300|50|0.05|ok||Toys & sports
+# ---------- art, crafts, music ----------
+Painting (original, by artist)|painting canvas art tanjore mysore painting madhubani warli|970191|5000|1|check|ART|Art & music
+Handicraft (wood)|handicraft wooden craft channapatna toys sandalwood|442090|800|0.5|ok||Art & music
+Sandalwood items|sandalwood chandan carving|442090|2000|0.3|check|CITES|Art & music
+Handicraft (metal / brass)|brass handicraft metal craft bidriware|830629|1500|1|ok||Art & music
+Pottery / terracotta|pottery terracotta clay|691390|500|1|ok||Art & music
+Antique (over 100 years old)|antique old coin heritage vintage|970690|10000|1|check|ANTIQUE|Art & music
+Ivory / coral / shell items|ivory coral conch shankha shell|960190|2000|0.2|banned|CITES|Art & music
+Guitar|guitar acoustic guitar|920290|6000|3|ok||Art & music
+Tabla / dholak|tabla dholak drum mridangam|920600|5000|4|ok||Art & music
+Flute (bansuri)|flute bansuri|920590|500|0.2|ok||Art & music
+Veena / sitar|veena sitar|920290|20000|5|ok||Art & music
+Harmonium|harmonium|920590|10000|8|ok||Art & music
+Keyboard (music)|keyboard casio piano|920710|8000|5|ok||Art & music
+# ---------- baby ----------
+Baby clothes|baby clothes infant clothes|611120|500|0.2|ok||Baby
+Baby milk powder / formula|baby formula lactogen nan infant milk|190110|600|0.5|limit|INFANT|Baby
+Baby food (cereal, Cerelac)|cerelac baby food|190110|300|0.3|check|MILKPOWDER|Baby
+Baby oil / powder|baby oil baby powder johnson|330499|200|0.2|ok||Baby
+Baby toys / rattles|rattle baby toys|950300|300|0.2|ok||Baby
+Baby carrier / stroller|stroller pram baby carrier|871500|5000|7|ok||Baby
+# ---------- tools, car, misc ----------
+Tools (screwdriver set, spanners)|tools screwdriver spanner hammer toolkit|820590|800|1|ok||Tools & other
+Swiss knife / pocket knife|pocket knife swiss knife folding knife|821193|800|0.1|check|KNIFE|Tools & other
+Car / bike spare parts|spare parts car parts bike parts|870899|2000|1|ok||Tools & other
+Helmet (bike)|helmet bike helmet|650610|1500|1.2|ok||Tools & other
+Sewing items (needles, thread)|sewing needle thread|520420|100|0.1|ok||Tools & other
+Pet food|pet food dog food cat food pedigree|230910|500|1|check|PETFOOD|Tools & other
+Pet accessories (collar, leash)|dog collar leash pet|420100|400|0.2|ok||Tools & other
+Plants / bonsai (live)|plant bonsai tulsi plant sapling|060290|300|1|banned|PLANT|Tools & other
+Soil / sand|soil sand mud|253090|50|1|banned|SOIL|Tools & other
+Cigarettes, 1 pack|cigarettes cigarette gold flake classic|240220|300|0.03|limit|TOB|Tools & other
+Beedi|beedi bidi|240319|50|0.05|limit|TOB|Tools & other
+Chewing tobacco / gutka|gutka chewing tobacco khaini|240399|50|0.05|check|TOB|Tools & other
+Cash / bank notes|cash money currency rupees notes|490700|0|0.05|banned|CASH|Tools & other
+Gun / weapon / ammunition|gun pistol rifle weapon ammunition bullets airgun|930200|20000|1|banned|WEAPON|Tools & other
+Pepper spray|pepper spray|930400|500|0.1|banned|WEAPON|Tools & other
+Drugs / cannabis|ganja cannabis weed drugs marijuana|121190|1000|0.1|banned|DRUG|Tools & other
