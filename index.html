@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parcel Customs Helper – Prototype</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Parcel Customs Helper</h1>
+    <p class="sub">Sending a parcel abroad and worried about customs, taxes or fines? We help you at every step.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <ol class="steps" id="stepbar">
+    <li data-s="1" class="on">1. Start</li>
+    <li data-s="2">2. Items</li>
+    <li data-s="3">3. Addresses</li>
+    <li data-s="4">4. Check &amp; form</li>
+    <li data-s="5">5. Done</li>
+  </ol>
+
+  <!-- STEP 1 -->
+  <section id="s1" class="card">
+    <h2>Where is the parcel going?</h2>
+    <div class="grid3">
+      <label>Currency you want to use
+        <select id="currency">
+          <option value="EUR">Euro (€)</option>
+          <option value="INR" selected>Indian rupee (₹)</option>
+          <option value="USD">US dollar ($)</option>
+          <option value="TND">Tunisian dinar (TND)</option>
+        </select>
+      </label>
+      <label>From
+        <select id="from">
+          <option value="IN" selected>India</option>
+          <option value="TN">Tunisia</option>
+          <option value="US">United States</option>
+          <option value="TR">Turkey</option>
+        </select>
+      </label>
+      <label>To
+        <select id="to">
+          <option value="DE" selected>Germany</option>
+          <option value="FR">France</option>
+          <option value="NL">Netherlands</option>
+        </select>
+      </label>
+    </div>
+    <label class="inline">Is this a gift or something you bought online?
+      <select id="kind">
+        <option value="gift" selected>Gift from a private person</option>
+        <option value="purchase">Online purchase from a shop</option>
+      </select>
+    </label>
+    <p id="routeMsg" class="hint"></p>
+    <div class="actions"><button id="go2" class="primary">Continue</button></div>
+  </section>
+
+  <!-- STEP 2 -->
+  <section id="s2" class="card hidden">
+    <h2>What are you sending?</h2>
+    <p class="hint">Start typing, e.g. <i>inst</i>, and pick the item from the list. The customs code is added automatically.</p>
+    <div class="search">
+      <input id="q" type="text" autocomplete="off" placeholder="Type an item…">
+      <ul id="sugg" class="sugg hidden"></ul>
+    </div>
+
+    <div id="picked" class="picked hidden">
+      <div class="row">
+        <div><b id="pName"></b><br><span class="code">Customs code (HS): <span id="pCode"></span></span></div>
+        <span id="pBadge" class="badge"></span>
+      </div>
+      <p id="pNote" class="note hidden"></p>
+      <div class="grid3">
+        <label>Quantity
+          <input id="qty" type="number" min="1" value="1">
+        </label>
+        <label>Total value (<span class="cur"></span>)
+          <input id="val" type="number" min="0" step="1">
+        </label>
+        <div class="typical">Typical value<br><b id="typ"></b><br><small>from our price database</small></div>
+      </div>
+      <p id="valWarn" class="warn hidden"></p>
+      <div class="actions"><button id="addItem" class="primary">Add item to basket</button></div>
+    </div>
+
+    <details class="own">
+      <summary>Item not in the list? Add your own</summary>
+      <div class="grid3">
+        <label>Item name
+          <input id="ownName" type="text" placeholder="e.g. Homemade chakli">
+        </label>
+        <label>Category
+          <select id="ownCat"></select>
+        </label>
+        <label>Quantity
+          <input id="ownQty" type="number" min="1" value="1">
+        </label>
+        <label>Total value (<span class="cur"></span>)
+          <input id="ownVal" type="number" min="0" step="1">
+        </label>
+      </div>
+      <p class="hint">The code comes from the category. We mark it “please check” – customs may ask for details.</p>
+      <div class="actions"><button id="addOwn">Add own item</button></div>
+    </details>
+
+    <h3>Basket</h3>
+    <table class="basket">
+      <thead><tr><th>Item</th><th>Code</th><th>Qty</th><th>Value</th><th>Check</th><th></th></tr></thead>
+      <tbody id="basketBody"><tr><td colspan="6" class="empty">No items yet</td></tr></tbody>
+    </table>
+    <div id="basketTotal" class="total"></div>
+    <div class="actions">
+      <button id="back1">Back</button>
+      <button id="go3" class="primary">Checkout</button>
+    </div>
+  </section>
+
+  <!-- STEP 3 -->
+  <section id="s3" class="card hidden">
+    <h2>Addresses</h2>
+    <p class="hint">Demo data is filled in. Change it if you like.</p>
+    <div class="grid2">
+      <fieldset>
+        <legend>From (sender)</legend>
+        <label>Name <input id="fName" value="Priya Sharma"></label>
+        <label>Street <input id="fStreet" value="12, 4th Cross, Jayanagar"></label>
+        <label>City + PIN <input id="fCity" value="Bengaluru 560011"></label>
+        <label>Phone <input id="fPhone" value="+91 98765 43210"></label>
+      </fieldset>
+      <fieldset>
+        <legend>To (receiver)</legend>
+        <label>Name <input id="tName" value="Arjun Rao"></label>
+        <label>Street <input id="tStreet" value="Musterstraße 5, Zimmer 10"></label>
+        <label>Postcode + city <input id="tCity" value="08056 Zwickau"></label>
+        <label>Phone <input id="tPhone" value="+49 151 00000000"></label>
+      </fieldset>
+    </div>
+    <label class="inline">Parcel weight (kg, estimated from your items – change if you weighed it)
+      <input id="weight" type="number" min="0" step="0.1">
+    </label>
+    <div class="actions">
+      <button id="back2">Back</button>
+      <button id="go4" class="primary">Show preview</button>
+    </div>
+  </section>
+
+  <!-- STEP 4 -->
+  <section id="s4" class="card hidden">
+    <h2>Check everything</h2>
+
+    <div id="ruleBox" class="box"></div>
+    <div id="costBox" class="box"></div>
+
+    <h3>Preview: customs declaration (CN23)</h3>
+    <div id="cn23" class="cn23"></div>
+
+    <details class="own">
+      <summary>Electronic data sent to the post / courier</summary>
+      <pre id="json"></pre>
+    </details>
+
+    <div class="actions">
+      <button id="back3">Something is wrong – go back</button>
+      <button id="go5" class="primary">This is correct</button>
+    </div>
+  </section>
+
+  <!-- STEP 5 -->
+  <section id="s5" class="card hidden">
+    <h2>Your form is ready</h2>
+    <div class="box">
+      <p><b>Service fee: <span id="fee"></span></b> (demo – no real payment)</p>
+      <p class="hint">Shipping from India costs around ₹1,500 per kg, so for a <span id="kgTxt"></span> parcel shipping is about <span id="shipTxt"></span>. Our fee is about <span id="pctTxt"></span> of that.</p>
+    </div>
+    <div class="actions">
+      <button id="print" class="primary">Download / print the form</button>
+      <button id="restart">Start a new parcel</button>
+    </div>
+    <h3>If the parcel is held at the customs office (Zollamt)</h3>
+    <ul class="check">
+      <li>Bring your passport or ID card.</li>
+      <li>Bring this printed form and the customs letter you received.</li>
+      <li>Bring proof of value if you have it (receipt, photo of price tags, message from the sender).</li>
+      <li>For a gift: a short note from the sender that it is a gift.</li>
+      <li>Items that are not allowed (e.g. ghee) will be kept by customs – they are not returned.</li>
+    </ul>
+  </section>
+
+  <p class="foot">Prototype for the Digital Business Models course (WHZ, 2026/27). Demo only: the item list, prices, exchange rates and rules are simplified and not legal advice. Official rules: zoll.de.</p>
+</main>
+
+<script src="items.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
